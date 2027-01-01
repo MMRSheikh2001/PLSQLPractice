@@ -1,0 +1,17 @@
+VARIABLE x NUMBER
+BEGIN
+    :x := 100;
+END;
+/
+PRINT x
+
+
+VARIABLE b_emp_salary NUMBER
+BEGIN
+    SELECT salary
+    INTO   :b_emp_salary
+    FROM   hr.employees
+    WHERE  employee_id = 100;
+END;
+/
+PRINT b_emp_salary
